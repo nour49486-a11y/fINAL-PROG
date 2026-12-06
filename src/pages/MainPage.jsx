@@ -1,4 +1,4 @@
-import Footer from "../compounent/footer";
+import Footer from "../compounent/Footer";
 import Header from "../compounent/Header";
 import Table from "../compounent/Table";
 import bg from "../assets/3s-background-sides.svg";
