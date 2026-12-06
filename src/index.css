@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "animate.css";
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap");
+@plugin "daisyui";
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');

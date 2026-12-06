@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 500" role="img" aria-labelledby="title desc">
+  <title id="title">3S — Secured Smart Systems</title>
+  <desc id="desc">Interlocking cyan and navy circles with a white 3S mark, a curved Since 2006 inscription, and the company name below.</desc>
+  <defs>
+    <linearGradient id="cyan" x1="0" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#65d9ee"/><stop offset="1" stop-color="#36b7d8"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#164878"/><stop offset="1" stop-color="#092d59"/>
+    </linearGradient>
+    <path id="date-arc" d="M 63,258 A 194,194 0 0,1 229,52"/>
+  </defs>
+  <!-- soft gray swoosh/shadow beneath the original mark -->
+  <path d="M 292,371 C 365,417 438,379 478,309 C 501,268 505,226 499,198" fill="none" stroke="#c9c7c7" stroke-width="32" stroke-linecap="butt" opacity=".72"/>
+  <!-- two overlapping roundels -->
+  <circle cx="192" cy="244" r="137" fill="url(#cyan)"/>
+  <circle cx="306" cy="230" r="162" fill="url(#blue)"/>
+  <!-- third blue tone in the shared lens where both circles overlap -->
+  <path d="M 200.3,107.3 A 137,137 0 0 1 233.1,374.7 A 162,162 0 0 1 200.3,107.3 Z" fill="#286ba8"/>
+  <!-- white custom-style 3 and S lettering with the dark blue keyline from the source -->
+  <text x="88" y="356" font-family="Arial Black, Arial, sans-serif" font-size="286" font-weight="900" letter-spacing="-23" fill="#fff">3</text>
+  <text x="218" y="356" font-family="Arial Black, Arial, sans-serif" font-size="345" font-weight="900" letter-spacing="-18" fill="#fff">S</text>
+  <!-- original inscription follows the upper-left curve -->
+  <text fill="#85888a" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="600" letter-spacing="1.1">
+    <textPath href="#date-arc" startOffset="1%">Since 2006</textPath>
+  </text>
+  <!-- company name; the first letter of each word is blue -->
+  <text x="260" y="472" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing=".6" fill="#686f77"><tspan fill="#174b7f">S</tspan><tspan>ecured </tspan><tspan fill="#174b7f">S</tspan><tspan>mart </tspan><tspan fill="#174b7f">S</tspan><tspan>ystems</tspan></text>
+</svg>
+
+
+
+
+
+
+
